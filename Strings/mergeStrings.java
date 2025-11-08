@@ -1,5 +1,9 @@
 
-//question link 1768. Merge Strings Alternately : https://leetcode.com/problems/merge-strings-alternately/description/?envType=study-plan-v2&envId=leetcode-75
+/*
+Leetcode 1768: Merge Strings Alternately
+problrm link: https://leetcode.com/problems/merge-strings-alternately/description/?envType=study-plan-v2&envId=leetcode-75
+difficulty: Easy
+*/
 
 package Strings;
 
